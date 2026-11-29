@@ -9,8 +9,13 @@ Ce dépôt contient l'ensemble des scripts Python nécessaires à la création d
 ainsi que les figures produites.
 
 ---
-
-## 1. Contexte
+## 1. Environnement
+Ce projet a été réalisé dans un environnement conda contenant :
+- python 3.14.8
+- numpy 2.5.3
+- sympy 1.14.0
+  
+## 2. Contexte
 
 Le projet s'appuie sur l'article :
 
@@ -24,9 +29,9 @@ entre une **réaction locale non linéaire** (boucle de rétroaction positive) e
 L'objectif du projet est de reproduire les principales figures de l'article puis d'aller un peu
 plus loin (effet séparé des paramètres, stabilité numérique, rôle de ε).
 
-## 2. Le modèle de FitzHugh-Nagumo
+## 3. Le modèle de FitzHugh-Nagumo
 
-### 2.1 Réaction locale (un point isolé)
+### 3.1 Réaction locale (un point isolé)
 
 $$
 \frac{du}{dt} = u - u^3 - v
@@ -58,7 +63,7 @@ Selon `b` (avec `a = 0.1`), on obtient trois régimes :
 | **Excitable** | 1.5 | un seul état stable, mais une perturbation supra-seuil déclenche une excursion complète |
 | **Oscillant** | 1   | point fixe instable → cycle limite (oscillations spontanées)                            |
 
-### 2.2 Réaction + diffusion (tube 1D)
+### 3.2 Réaction + diffusion (tube 1D)
 
 $$
 \frac{\partial u}{\partial t} = u - u^3 - v + D\,\frac{\partial^2 u}{\partial x^2}
@@ -71,7 +76,7 @@ sans flux** (conditions de Neumann).
 
 ---
 
-## 3. Organisation du dépôt
+## 4. Organisation du dépôt
 
 ```
 DYN_FHN_rapport_2026/
