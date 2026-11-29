@@ -3,7 +3,7 @@
 Projet de **M2 Bioinformatique – UE BS1** : étude du modèle de **FitzHugh-Nagumo (FHN)** et des
 **ondes de déclenchement spatiales** (_trigger waves_).
 
-Auteurs : **Arthur GRIOT** et **David Ndjabengue Doumbeneny**
+Auteurs : **Arthur Griot** et **David Ndjabengue Doumbeneny**
 
 Ce dépôt contient l'ensemble des scripts Python nécessaires à la création des figures du rapport,
 ainsi que les figures produites.
